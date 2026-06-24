@@ -1,0 +1,9 @@
+/.venv-*/
+/.ruff_cache/
+/**/.hf-cache/
+/**/.matplotlib-cache/
+/**/outputs/
+/**/__pycache__/
+.env
+.DS_Store
+__pycache__/

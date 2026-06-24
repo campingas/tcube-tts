@@ -1,0 +1,5 @@
+https://127.0.0.1:11445 {
+	import tts_common
+	tls internal
+	reverse_proxy 127.0.0.1:10110
+}

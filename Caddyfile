@@ -1,0 +1,14 @@
+# Shared HTTPS front door for tcube-tts workers.
+#
+# Add a new service by creating a new file under caddy/services/ that defines a
+# site block, imports tts_common, and reverse_proxies to the local HTTP port.
+
+(tts_common) {
+	encode zstd gzip
+	header {
+		-Server
+		X-Content-Type-Options "nosniff"
+	}
+}
+
+import caddy/services/*.caddy
